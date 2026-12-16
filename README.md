@@ -6,9 +6,10 @@
 
 **Fast. Intelligent. Reliable. Titanium.**
 
-A free, native download manager for Windows, macOS and Linux — segmented
-multi-connection transfers, verified resume, BitTorrent, video extraction and
-an embedded VPN in a single Rust application with the Titanium Core interface.
+A free, native download manager for Windows, macOS and Linux, built for
+faster downloads: up to 64 parallel connections per file, resume you can
+trust, BitTorrent, video downloads and an embedded VPN — all in one Rust
+application with a clean, customizable interface.
 
 [**Download**](https://titanium-download-manager.pages.dev/download) ·
 [Website](https://titanium-download-manager.pages.dev) ·
@@ -34,29 +35,31 @@ an embedded VPN in a single Rust application with the Titanium Core interface.
 
 ## Why TDM
 
-Most download managers bolt a GUI onto an aging engine — or charge for the
-good parts. TDM is a modern Rust transfer core behind a native
-[Titanium Core](https://titanium-download-manager.pages.dev/about#technology)
-interface (Slint — no Electron, no bundled adware history):
+Most download managers are slow, dated — or charge for the good parts. TDM
+is a modern Rust download engine behind a clean, native interface
+(Slint — no Electron, no bundled adware history):
 
-- **Segmented & adaptive** — up to 64 parallel connections per file, tuned by a
-  measured calibration pass; per-host rate-limit learning with polite back-off;
-  a global cap of 128 connections across all downloads.
-- **Resume you can trust** — a server must prove range support with a real
-  `206 Partial Content` + `Content-Range` answer before resume is trusted;
-  crash-safe chunk tables; ETag / Last-Modified validation.
-- **Everything in one list** — HTTP(S), torrents and magnets (built-in
-  librqbit), live-stream recording, HLS/DASH/HDS/Smooth video extraction with
-  quality, subtitle and audio-track selection — plus timestamp clipping.
-- **Embedded VPN** *(Windows)* — VLESS / VMess / Trojan / Shadowsocks-2022
-  client with automatic fastest-server selection and a strict kill-switch.
-- **Browser integration** — the add-on ships inside the app and installs
+- **Accelerated download speeds** — up to 64 parallel connections per file,
+  tuned automatically for your connection and each server; learns each
+  server's limits and backs off politely; up to 128 connections across all
+  downloads at once. HTTP/3 is enabled and can be forced manually in settings.
+- **Resume you can trust** — before resuming, TDM checks that the server
+  really supports it and that the file is still the same file, so the finished
+  download is complete and correct.
+- **All your downloads, in one place** — HTTP(S), torrents and magnets
+  (built-in librqbit), live-stream recording, and HLS/DASH/HDS/Smooth video
+  downloads with quality, subtitle and audio-track choice — even just part
+  of a video.
+- **A VPN built into the app** *(Windows)* — VLESS / VMess / Trojan /
+  Shadowsocks-2022 support with automatic fastest-server selection and a
+  kill-switch.
+- **Works with your browser** — the add-on ships inside the app and installs
   itself on Windows for Chrome, Edge, Brave, Opera, Chromium and Vivaldi;
-  Firefox gets a signed add-on. Downloads jump into TDM in about a click.
-- **Titanium Core appearance** — 8 themes, 9 icon sets, 5 window materials,
+  Firefox gets a signed add-on. Downloads go straight to TDM.
+- **Customizable & stylish** — 8 themes, 9 icon sets, 5 window materials,
   tray integration, 36 interface languages.
-- **Private by default** — no telemetry, no ads, no account; passwords live in
-  the OS keystore; TLS validation is never disabled.
+- **Private by default** — no telemetry, no ads, no account; passwords are
+  kept in your system's credential store.
 
 Full details: [feature tour](https://titanium-download-manager.pages.dev/features) ·
 [evidence-based comparison](https://titanium-download-manager.pages.dev/compare) ·
@@ -108,7 +111,7 @@ for per-browser status and setup instructions.
 |---|---|
 | Language | Rust (stable), single Cargo workspace |
 | Interface | Slint — one native UI on Windows, macOS, Linux |
-| HTTP engine | Custom async core: HTTP/1.1, HTTP/2 (ALPN), HTTP/3/QUIC engine |
+| HTTP engine | Custom async core: HTTP/1.1, HTTP/2 (ALPN), HTTP/3/QUIC (enabled; can be forced manually) |
 | Torrents | librqbit (BitTorrent in-process) |
 | Media | Embedded FFmpeg libraries, statically linked |
 | VPN | Built-in VLESS / VMess / Trojan / Shadowsocks-2022 (Windows) |
