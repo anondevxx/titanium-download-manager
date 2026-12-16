@@ -82,27 +82,28 @@ Download status and per-platform instructions:
 
 ## Screenshots
 
-> 📷 *Media placeholders — genuine captures from release builds will replace
-> these before launch. Planned captures: main window, add-download dialog,
-> download progress, torrent management, browser integration, settings,
-> themes/materials, and per-platform (Windows/macOS/Linux) views.
-> See `docs/media/MANIFEST.md` for the full capture list.*
+<details>
+<summary>Screenshots and clips</summary>
 
-| Planned asset | Contents |
+[![Download progress](docs/media/gifs/download-progress-dark.gif)](docs/media/videos/download-progress-dark-hyperglass.mp4)
+
+| [![Download progress](docs/media/gifs/download-progress-light.gif)](docs/media/videos/download-progress-light-mica.mp4) | [![Torrent download](docs/media/gifs/torrent-download.gif)](docs/media/videos/torrent-download.mp4) |
 |---|---|
-| `docs/media/screenshots/main-window.png` | Main download manager window |
-| `docs/media/screenshots/add-download.png` | Add download dialog |
-| `docs/media/screenshots/torrents.png` | Torrent management |
-| `docs/media/gifs/browser-to-desktop.gif` | Browser click → TDM handoff |
+| Download progress | Torrent download |
+
+| ![Main window](docs/media/screenshots/main-window-light.png) | ![Main window](docs/media/screenshots/main-window-dark.png) | ![Appearance settings](docs/media/screenshots/appearance-settings.png) |
+|---|---|---|
+| Main window | Main window | Appearance settings |
+
+</details>
 
 ## Browser integration
 
 The browser add-on (Manifest V3) is bundled with the desktop app and bridges
 to it over a localhost native-messaging channel — no cloud relay, no account.
-Store status: Firefox is submitted and awaiting review, and Edge is submitted
-and publishing; no listing is approved or live yet, and other listings are
-still pending. Safari support is planned for the future — it is not available
-yet. See the [extensions page](https://titanium-download-manager.pages.dev/extensions)
+Store status: Firefox, Edge and Chrome are submitted and in review; Opera
+submission is pending. Safari support is planned for the future — it is not
+available yet. See the [extensions page](https://titanium-download-manager.pages.dev/extensions)
 for per-browser status and setup instructions.
 
 ## Technology stack

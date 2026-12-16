@@ -12,27 +12,27 @@ README and website reference these paths.
 ## Required captures
 
 ### Windows (`screenshots/`)
-- [ ] `main-window.png` — main download manager window, populated list
+- [x] `main-window.png` — main download manager window, populated list → `screenshots/main-window-light.png`, `screenshots/main-window-dark.png` (2026-12-16)
 - [ ] `add-download.png` — add download / new task dialog
-- [ ] `download-progress.png` — active segmented download with speed readout
-- [ ] `torrents.png` — torrent/magnet management view
+- [x] `download-progress.png` — active segmented download with speed readout → `gifs/download-progress-{light,dark}.gif`, `videos/download-progress-{light-mica,dark-hyperglass}.mp4` (2026-12-16)
+- [x] `torrents.png` — torrent/magnet management view → `gifs/torrent-download.gif`, `videos/torrent-download.mp4` (2026-12-16)
 - [ ] `browser-integration.png` — extension popup / capture flow
-- [ ] `settings.png` — settings dialog
-- [ ] `themes.png` — theme/material comparison (collage or series)
+- [x] `settings.png` — settings dialog → `screenshots/appearance-settings.png` (2026-12-16)
+- [x] `themes.png` — theme/material comparison (series) → `screenshots/main-window-{light,dark}.png` + website platform tiles (2026-12-16)
 - [ ] `icons.png` — icon set showcase (optional)
 
 ### macOS (`screenshots/`)
-- [ ] `main-window-macos.png`
+- [x] `main-window-macos.png` — website `src/assets/img/showcase/macos-main.png` (guest-window crop, 2026-12-16)
 - [ ] `settings-macos.png`
 
 ### Linux (`screenshots/`)
-- [ ] `main-window-linux.png`
+- [x] `main-window-linux.png` — website `src/assets/img/showcase/debian-main.png` (guest-desktop crop, 2026-12-16)
 - [ ] `desktop-integration.png` — tray/menu integration if visible
 
 ### Cross-platform (`gifs/`, `videos/`)
 - [ ] `gifs/browser-to-desktop.gif` — browser click → TDM receiving download (≤15 s, ≤5 MB)
 - [ ] `videos/demo.mp4` — 60–90 s product tour (optional, WebM/MP4 ≤1080p)
-- [ ] `videos/speed-demo.mp4` — segmented download vs browser baseline (only with real benchmark data)
+- [x] `videos/speed-demo.mp4` — segmented download (real captures, no baseline claim) → `videos/download-progress-{light-mica,dark-hyperglass}.mp4` (2026-12-16)
 
 ## Technical requirements
 
