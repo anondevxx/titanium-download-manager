@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Titanium Browser Integration</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1a1a1a}
+  h1{font-size:1.6rem} h2{font-size:1.15rem;margin-top:1.8em}
+  .meta{color:#555;font-size:.9rem}
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Titanium Browser Integration</h1>
+<p class="meta">Extension for Titanium Download Manager · Last updated: 2026-12-16 ·
+Publisher: Titanium Download Manager · Support contact: https://titanium-download-manager.pages.dev/support</p>
+
+<h2>What this extension is</h2>
+<p>Titanium Browser Integration is the browser companion to the Titanium
+Download Manager desktop application ("TDM", installed separately on your
+computer). Its only purpose is to hand browser downloads and media you
+choose to TDM, which downloads them with its own engine.</p>
+
+<h2>Data the extension processes, and why</h2>
+<p>Only when you use your browser normally and ask for a download (including
+downloads your TDM settings tell it to intercept):</p>
+<ul>
+<li><strong>Download details</strong> — URL, suggested filename, type, referring page.</li>
+<li><strong>Request details for that download</strong> — the headers your browser sent for it (such as language, referrer, user-agent) and, where needed for the download to work, <strong>cookies for that site</strong>, so TDM can fetch files that require you to be signed in.</li>
+<li><strong>Media information on a page</strong> — URLs of videos/audio/streams the page is playing, so the extension can offer them to TDM. It also observes whether an ad is currently playing, so ads are not offered as content.</li>
+<li><strong>Your extension settings</strong> (on/off, intercepted file types, appearance) and a <strong>pairing secret</strong> for your computer's TDM app, stored in your browser's local extension storage.</li>
+</ul>
+
+<h2>Where the data goes</h2>
+<ul>
+<li><strong>To the TDM app on your own computer — and nowhere else.</strong> The extension sends the items above to your locally installed TDM app over a private local channel (native messaging, or a signed connection to 127.0.0.1 on this device) that only the extension IDs TDM ships can use. Pairing requires your approval inside TDM.</li>
+<li><strong>To the site you are downloading from</strong>, only in that TDM then performs the download you requested, and the extension may fetch a stream playlist from that same media origin to list its qualities.</li>
+</ul>
+<p><strong>We do not collect, receive, sell, or transmit your browsing data to any
+remote server.</strong> There is no analytics, advertising, tracking, or telemetry
+in the extension. We cannot see your downloads, cookies, or browsing —
+they never leave your device except to the websites you yourself contact.</p>
+
+<h2>Storage and retention</h2>
+<p>Settings and the pairing secret stay in the extension's local browser
+storage on your device until you remove the extension or reset the
+connection. Temporary per-tab media lists are kept only for the browser
+session. What TDM does with a handed-off download (your download list and
+settings) is covered by the TDM application's own privacy information;
+by default TDM keeps that data in your user profile on your device.</p>
+
+<h2>Your choices</h2>
+<ul>
+<li>Turn the extension off or pause interception in its popup/options.</li>
+<li>Exclude sites and file types in TDM's Options &gt; File Types.</li>
+<li>Remove the extension at any time; local extension storage is removed with it. Uninstalling the extension does not delete TDM or its files.</li>
+</ul>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the hosted text here is the current version.
+Questions: https://titanium-download-manager.pages.dev/support.</p>
+
+<h2>Limited-use commitment</h2>
+<p>The extension uses the data above only to provide its single purpose —
+delivering downloads you request to your local TDM app. It is not sold,
+not transferred to third parties (other than the local app transport
+described above), and not used for advertising or any unrelated purpose.</p>
+</body>
+</html>

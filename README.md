@@ -26,10 +26,9 @@ an embedded VPN in a single Rust application with the Titanium Core interface.
 
 > **Project status:** this repository is the official public project and
 > distribution page — README, media, release notes and compiled binaries via
-> [Releases](https://github.com/PENDING_GITHUB_OWNER/titanium-download-manager/releases).
+> [Releases](https://github.com/anondevxx/titanium-download-manager/releases).
 > The application source code is currently private; its publication is a
-> deliberate future decision. `PENDING_GITHUB_OWNER` is replaced with the real
-> owner once the repository is created.
+> deliberate future decision.
 
 ## Why TDM
 
@@ -71,7 +70,7 @@ Full details: [feature tour](https://titanium-download-manager.pages.dev/feature
 | Linux | aarch64 | — | Planned |
 
 All binaries are published on
-[GitHub Releases](https://github.com/PENDING_GITHUB_OWNER/titanium-download-manager/releases)
+[GitHub Releases](https://github.com/anondevxx/titanium-download-manager/releases)
 with SHA-256 checksums and release notes. Direct downloads and per-platform
 instructions: <https://titanium-download-manager.pages.dev/download>
 
@@ -115,7 +114,7 @@ for per-browser status and setup instructions.
 
 1. Open the [download page](https://titanium-download-manager.pages.dev/download)
    and pick your platform — or grab the latest build from
-   [Releases](https://github.com/PENDING_GITHUB_OWNER/titanium-download-manager/releases).
+   [Releases](https://github.com/anondevxx/titanium-download-manager/releases).
 2. **Windows** — run the installer (current-user, no admin rights). SmartScreen
    may warn on unsigned builds; verify the SHA-256 checksum first.
 3. **macOS** — drag to Applications. Developer ID builds are notarized; ad-hoc
@@ -136,7 +135,7 @@ listed in the third-party notices shipped inside the app (Help → Credits).
 
 ## Support
 
-- **Bug reports & questions:** [issue tracker](https://github.com/PENDING_GITHUB_OWNER/titanium-download-manager/issues) *(opens with the repository)*
+- **Bug reports & questions:** [issue tracker](https://github.com/anondevxx/titanium-download-manager/issues) *(opens with the repository)*
 - **Security reports:** private advisory via the repository — please do not open public issues for vulnerabilities
 - **Everything else:** <https://titanium-download-manager.pages.dev/support>
 
