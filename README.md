@@ -25,8 +25,10 @@ an embedded VPN in a single Rust application with the Titanium Core interface.
 ---
 
 > **Project status:** this repository is the official public project and
-> distribution page — README, media, release notes and compiled binaries via
-> [Releases](https://github.com/anondevxx/titanium-download-manager/releases).
+> distribution page — README, media and release notes, with compiled binaries
+> to be published via
+> [Releases](https://github.com/anondevxx/titanium-download-manager/releases)
+> with the first public release (packages are not published yet).
 > The application source code is currently private; its publication is a
 > deliberate future decision.
 
@@ -64,15 +66,16 @@ Full details: [feature tour](https://titanium-download-manager.pages.dev/feature
 
 | Platform | Architectures | Package | Status |
 |---|---|---|---|
-| Windows 10 / 11 | x64 · x86 · ARM64 | Installer (no admin rights) | Available |
-| macOS 12+ | Apple Silicon · Intel | `.dmg` | Available |
-| Linux | x86_64 | `.deb` · `.rpm` · AppImage | Available |
+| Windows 10 / 11 | x64 · x86 · ARM64 | Installer (no admin rights) | Pending first release |
+| macOS 12+ | Apple Silicon · Intel | `.dmg` | Pending first release |
+| Linux | x86_64 | `.deb` · `.rpm` · AppImage | Pending first release |
 | Linux | aarch64 | — | Planned |
 
-All binaries are published on
+Binaries will be published on
 [GitHub Releases](https://github.com/anondevxx/titanium-download-manager/releases)
-with SHA-256 checksums and release notes. Direct downloads and per-platform
-instructions: <https://titanium-download-manager.pages.dev/download>
+with SHA-256 checksums and release notes; no packages are published yet.
+Download status and per-platform instructions:
+<https://titanium-download-manager.pages.dev/download>
 
 ## Screenshots
 
@@ -93,8 +96,10 @@ instructions: <https://titanium-download-manager.pages.dev/download>
 
 The browser add-on (Manifest V3) is bundled with the desktop app and bridges
 to it over a localhost native-messaging channel — no cloud relay, no account.
-Store listings for Chrome, Edge, Firefox and Opera are pending first public
-release; see the [extensions page](https://titanium-download-manager.pages.dev/extensions)
+Store status: Firefox is submitted and awaiting review, and Edge is submitted
+and publishing; no listing is approved or live yet, and other listings are
+still pending. Safari support is planned for the future — it is not available
+yet. See the [extensions page](https://titanium-download-manager.pages.dev/extensions)
 for per-browser status and setup instructions.
 
 ## Technology stack
@@ -113,8 +118,9 @@ for per-browser status and setup instructions.
 ## Installation
 
 1. Open the [download page](https://titanium-download-manager.pages.dev/download)
-   and pick your platform — or grab the latest build from
-   [Releases](https://github.com/anondevxx/titanium-download-manager/releases).
+   and pick your platform. Builds will also appear on
+   [Releases](https://github.com/anondevxx/titanium-download-manager/releases)
+   once the first public release is published.
 2. **Windows** — run the installer (current-user, no admin rights). SmartScreen
    may warn on unsigned builds; verify the SHA-256 checksum first.
 3. **macOS** — drag to Applications. Developer ID builds are notarized; ad-hoc
