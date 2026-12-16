@@ -69,7 +69,7 @@ Full details: [feature tour](https://titanium-download-manager.pages.dev/feature
 
 | Platform | Architectures | Package | Status |
 |---|---|---|---|
-| Windows 10 / 11 | x64 · x86 · ARM64 | Installer (no admin rights) | Pending first release |
+| Windows 7 and later | x64 · x86 · ARM64 | Installer (no admin rights) | Pending first release |
 | macOS 12+ | Apple Silicon · Intel | `.dmg` | Pending first release |
 | Linux | x86_64 | `.deb` · `.rpm` · AppImage | Pending first release |
 | Linux | aarch64 | — | Planned |
