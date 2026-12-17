@@ -6,14 +6,16 @@
 
 **Fast. Intelligent. Reliable. Titanium.**
 
-A free, native download manager for Windows, macOS and Linux, built for
-faster downloads: up to 64 parallel connections per file, resume you can
-trust, BitTorrent, video downloads and an embedded VPN — all in one Rust
-application with a clean, customizable interface.
+A free Internet Download Manager (IDM) alternative for Windows, macOS and
+Linux. One native Rust app pulls a single file over up to 64 connections at
+once, resumes only after checking the server and the file really match, and
+handles torrents, video and live streams in the same list — no account, no
+ads, no trial clock.
 
 [**Download**](https://titanium-download-manager.pages.dev/download) ·
 [Website](https://titanium-download-manager.pages.dev) ·
 [Features](https://titanium-download-manager.pages.dev/features) ·
+[Compare](https://titanium-download-manager.pages.dev/compare) ·
 [Documentation](https://titanium-download-manager.pages.dev/docs) ·
 [Support](https://titanium-download-manager.pages.dev/support)
 
@@ -33,40 +35,108 @@ application with a clean, customizable interface.
 > The application source code is currently private; its publication is a
 > deliberate future decision.
 
-## Why TDM
+## Why people switch to TDM
 
-Most download managers are slow, dated — or charge for the good parts. TDM
-is a modern Rust download engine behind a clean, native interface
-(Slint — no Electron, no bundled adware history):
+Coming from IDM? The list will feel familiar, minus the licence fee and the
+trial reminder. Coming from Motrix, FDM, Prism or Mister Download Manager?
+The short version: same job, native on all three desktops, with HTTP/3 and a
+VPN built in instead of bolted on.
 
-- **Accelerated download speeds** — up to 64 parallel connections per file,
-  tuned automatically for your connection and each server; learns each
-  server's limits and backs off politely; up to 128 connections across all
-  downloads at once. HTTP/3 is enabled and can be forced manually in settings.
-- **Resume you can trust** — before resuming, TDM checks that the server
-  really supports it and that the file is still the same file, so the finished
-  download is complete and correct.
-- **All your downloads, in one place** — HTTP(S), torrents and magnets
-  (built-in librqbit), live-stream recording, and HLS/DASH/HDS/Smooth video
-  downloads with quality, subtitle and audio-track choice — even just part
-  of a video.
-- **A VPN built into the app** *(Windows)* — VLESS / VMess / Trojan /
-  Shadowsocks-2022 support with automatic fastest-server selection and a
-  kill-switch.
-- **Works with your browser** — the add-on ships inside the app and installs
-  itself on Windows for Chrome, Edge, Brave, Opera, Chromium and Vivaldi;
-  Firefox gets a signed add-on. Downloads go straight to TDM.
-- **Customizable & stylish** — 8 themes, 9 icon sets, 5 window materials,
-  tray integration, 36 interface languages.
-- **Private by default** — no telemetry, no ads, no account; passwords are
-  kept in your system's credential store.
+- **One file, up to 64 connections.** Ranges are handed to whichever
+  connection is free, slow ones are replaced mid-flight, and a shared budget
+  of 128 across all downloads stops five files starving each other.
+- **Resume that checks its work.** Before old and new parts are joined, TDM
+  verifies a real 206 response, matching Content-Range, and ETag /
+  Last-Modified — so a changed file upstream is caught, not corrupted.
+- **HTTP/1.1, HTTP/2 and HTTP/3.** The fastest protocol the server offers,
+  negotiated automatically; HTTP/3 can also be selected per download.
+- **Torrents without a second program.** Magnets and `.torrent` files in the
+  same list, with file selection, trackers and peers before the first byte.
+- **Video your way.** Every quality and audio track listed with its size
+  before you choose, subtitles included — or download only the minutes you
+  actually need. Live streams record as they play and stay playable.
+- **A VPN inside the app.** VLESS, VMess, Trojan and Shadowsocks-2022 with
+  fastest-server pick and a kill-switch. No separate VPN app, no TUN driver.
+- **Browser downloads just land here.** The add-on ships inside TDM, installs
+  itself on Windows, and hands links over localhost native messaging — no
+  cloud relay, no account.
+- **Yours to look at.** 8 themes, 9 icon sets, 5 window materials, tray
+  support, 36 languages. No telemetry, no ads; passwords live in your system
+  credential store.
 
-Full details: [feature tour](https://titanium-download-manager.pages.dev/features) ·
-[evidence-based comparison](https://titanium-download-manager.pages.dev/compare) ·
-[benchmark methodology](https://titanium-download-manager.pages.dev/benchmarks)
+Full tour: [features](https://titanium-download-manager.pages.dev/features) ·
+[head-to-head comparison](https://titanium-download-manager.pages.dev/compare)
 
-## Platform support
+## Screenshots
 
+<details>
+<summary>Screenshots and clips — every window here is the real app</summary>
+
+[![Download progress, dark theme](docs/media/gifs/download-progress-dark.gif)](docs/media/videos/download-progress-dark.mp4)
+
+*One file, sixteen streams: progress window in the dark theme, recorded live.*
+
+| [![Main window](docs/media/screenshots/windows-main.png)](docs/media/screenshots/windows-main.png) | [![Scheduler](docs/media/screenshots/scheduler-dialog.png)](docs/media/screenshots/scheduler-dialog.png) |
+|---|---|
+| Main window: categories on the left, queues underneath, downloads in one list | Scheduler: start a queue at 02:00, stop it at 08:00, choose what happens when it empties |
+
+| [![Site Grabber](docs/media/screenshots/site-grabber.png)](docs/media/screenshots/site-grabber.png) | [![Batch download](docs/media/screenshots/batch-dialog.png)](docs/media/screenshots/batch-dialog.png) |
+|---|---|
+| Site Grabber: paste a page, review what was found, download only what you tick | Batch: a list of links, or one address pattern expanded into a numbered series |
+
+| [![Speed limiter](docs/media/screenshots/speed-limiter-tab.png)](docs/media/screenshots/speed-limiter-tab.png) | [![Download progress detail](docs/media/screenshots/download-progress-detail.png)](docs/media/screenshots/download-progress-detail.png) |
+|---|---|
+| Per-download speed cap in KB/s, applied while the download runs | Every stream drawn live: range, speed and protocol per connection |
+
+| [![VPN panel](docs/media/screenshots/vpn-panel.png)](docs/media/screenshots/vpn-panel.png) | [![Browsers](docs/media/screenshots/browsers-settings.png)](docs/media/screenshots/browsers-settings.png) |
+|---|---|
+| Built-in VPN: fastest server first, kill-switch on the right | Browsers: which add-ons are found, enabled, and where they live |
+
+| [![Proxy / VPN settings](docs/media/screenshots/proxy-vpn-settings.png)](docs/media/screenshots/proxy-vpn-settings.png) | [![Appearance](docs/media/screenshots/appearance-settings.png)](docs/media/screenshots/appearance-settings.png) |
+|---|---|
+| Proxy and VPN options: server lists, privacy, your routes | Appearance: mode, palette, opacity, text size, nine icon sets |
+
+| [![Playlist download](docs/media/screenshots/playlist-downloads.png)](docs/media/screenshots/playlist-downloads.png) | [![Languages](docs/media/screenshots/languages-general.png)](docs/media/screenshots/languages-general.png) |
+|---|---|
+| Playlist: paste the address, pick a quality, number the files | General: language follows your system locale — 36 in the list |
+
+</details>
+
+<details>
+<summary><h2>Feature matrix</h2></summary>
+TDM against Motrix, Mister Download Manager (MDM), Prism, Zajil, Free
+Download Manager (FDM) and Internet Download Manager (IDM), from each
+project's own documentation. "—" means no public documentation was found,
+not that the feature is absent.
+
+| Capability | TDM | Motrix | Mister DM | Prism | Zajil | FDM | IDM |
+|---|---|---|---|---|---|---|---|
+| License | TDM License | MIT | GPL-3.0 | MIT | GPL-3.0 | Proprietary/freemium | Proprietary (paid) |
+| UI technology | Rust + Slint (native) | Electron + React | Rust + egui | Rust + Tauri/React | Rust + Tauri | Native | Native Windows |
+| Windows / macOS / Linux | ✓ / ✓ / ✓ | ✓ / ✓ / ✓ | ✓ / ✓ / ✓ | ✓ / ✓ / ✓ | ✓ / ✓ / ✓ | Win/macOS/Linux | Win only |
+| Segmented multi-connection | Up to 64, adaptive | Yes (aria2) | Yes | Up to 32, dynamic | Up to 32 | Yes | Yes |
+| Verified resume (206/Content-Range) | ✓ strict | ✓ | ✓ | ✓ If-Range | ✓ | ✓ | ✓ |
+| HTTP/1.1 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| HTTP/2 | ✓ | ✓ | — | ✓ | — | ✓ | ✓ |
+| HTTP/3 / QUIC | ✓ Enabled | — | — | — | — | — | — |
+| BitTorrent / magnets | ✓ librqbit | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| Video extraction | ✓ + clipping | Via plugins | ✓ | ✓ yt-dlp | ✓ yt-dlp | ✓ | ✓ browser grabber |
+| HLS / DASH streams | ✓ + HDS/Smooth | — | — | ✓ | — | ✓ | — |
+| Embedded VPN client | VLESS/VMess/Trojan/SS2022 | — | — | — | — | — | — |
+| Site grabber | ✓ | — | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Browser add-on | Bundled, self-installing | Store-listed | Store-listed | Store-listed | Store-listed | ✓ | ✓ |
+| UI languages | 36 | 2+ | ~87 | 16 | 2 (AR-first) | ~30 | ~40 |
+| Price | Free | Free | Free | Free | Free | Freemium | Paid licence |
+
+Looking for a specific one? TDM is the free IDM alternative with HTTP/3 and
+an embedded VPN; the Motrix alternative built native instead of Electron; the
+Prism and Mister Download Manager alternative with verified resume and
+36 languages. The [full comparison](https://titanium-download-manager.pages.dev/compare)
+links the same evidence on the website.
+</details>
+
+<details>
+<summary><h2>Platform support</h2></summary>
 | Platform | Architectures | Package | Status |
 |---|---|---|---|
 | Windows 7 and later | x64 · x86 · ARM64 | Installer (no admin rights) | Pending first release |
@@ -79,32 +149,17 @@ Binaries will be published on
 with SHA-256 checksums and release notes; no packages are published yet.
 Download status and per-platform instructions:
 <https://titanium-download-manager.pages.dev/download>
-
-## Screenshots
-
-<details>
-<summary>Screenshots and clips</summary>
-
-[![Download progress](docs/media/gifs/download-progress-dark.gif)](docs/media/videos/download-progress-dark-hyperglass.mp4)
-
-| [![Download progress](docs/media/gifs/download-progress-light.gif)](docs/media/videos/download-progress-light-mica.mp4) | [![Torrent download](docs/media/gifs/torrent-download.gif)](docs/media/videos/torrent-download.mp4) |
-|---|---|
-| Download progress | Torrent download |
-
-| ![Main window](docs/media/screenshots/main-window-light.png) | ![Main window](docs/media/screenshots/main-window-dark.png) | ![Appearance settings](docs/media/screenshots/appearance-settings.png) |
-|---|---|---|
-| Main window | Main window | Appearance settings |
-
 </details>
 
-## Browser integration
-
+<details>
+<summary><h2>Browser integration</h2></summary>
 The browser add-on (Manifest V3) is bundled with the desktop app and bridges
 to it over a localhost native-messaging channel — no cloud relay, no account.
 Store status: Firefox, Edge and Chrome are submitted and in review; Opera
 submission is pending. Safari support is planned for the future — it is not
 available yet. See the [extensions page](https://titanium-download-manager.pages.dev/extensions)
 for per-browser status and setup instructions.
+</details>
 
 ## Technology stack
 
