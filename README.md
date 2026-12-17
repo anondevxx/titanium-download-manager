@@ -42,6 +42,12 @@ trial reminder. Coming from Motrix, FDM, Prism or Mister Download Manager?
 The short version: same job, native on all three desktops, with HTTP/3 and a
 VPN built in instead of bolted on.
 
+Searching for an Internet Download Manager alternative, a YouTube downloader
+that lists real file sizes before you commit, or a Motrix / Prism / Mister
+Download Manager alternative that stays native on Windows, macOS and Linux?
+Start with the [feature matrix](#feature-matrix) below — every cell is from
+each project's own documentation.
+
 - **One file, up to 64 connections.** Ranges are handed to whichever
   connection is free, slow ones are replaced mid-flight, and a shared budget
   of 128 across all downloads stops five files starving each other.
@@ -70,7 +76,8 @@ Full tour: [features](https://titanium-download-manager.pages.dev/features) ·
 ## Screenshots
 
 <details>
-<summary>Screenshots and clips — every window here is the real app</summary>
+<summary><h2>Screenshots and clips</h2></summary>
+
 
 [![Download progress, dark theme](docs/media/gifs/download-progress-dark.gif)](docs/media/videos/download-progress-dark.mp4)
 
@@ -104,6 +111,7 @@ Full tour: [features](https://titanium-download-manager.pages.dev/features) ·
 
 <details>
 <summary><h2>Feature matrix</h2></summary>
+
 TDM against Motrix, Mister Download Manager (MDM), Prism, Zajil, Free
 Download Manager (FDM) and Internet Download Manager (IDM), from each
 project's own documentation. "—" means no public documentation was found,
@@ -137,6 +145,7 @@ links the same evidence on the website.
 
 <details>
 <summary><h2>Platform support</h2></summary>
+
 | Platform | Architectures | Package | Status |
 |---|---|---|---|
 | Windows 7 and later | x64 · x86 · ARM64 | Installer (no admin rights) | Pending first release |
@@ -153,6 +162,7 @@ Download status and per-platform instructions:
 
 <details>
 <summary><h2>Browser integration</h2></summary>
+
 The browser add-on (Manifest V3) is bundled with the desktop app and bridges
 to it over a localhost native-messaging channel — no cloud relay, no account.
 Store status: Firefox, Edge and Chrome are submitted and in review; Opera
@@ -204,8 +214,25 @@ listed in the third-party notices shipped inside the app (Help → Credits).
 - **Security reports:** private advisory via the repository — please do not open public issues for vulnerabilities
 - **Everything else:** <https://titanium-download-manager.pages.dev/support>
 
+## Support TDM
+
+TDM is free and always will be — no ads, no account, no trial. If it saves
+you time, voluntary donations help keep development independent:
+
+**Cryptocurrency** (click to copy on the [support page](https://titanium-download-manager.pages.dev/support#donations)):
+
+| Coin | Address |
+|---|---|
+| XMR (Monero) | `44c9TZ69umA7Y9hKdQuFVGBSz31D5tUDDKz35Kyv8kAJHMuZtxoKxs6XUrm8goBdRUXXa61Tt6BANVo1nVnieHE16YfB2Nv` |
+| BTC (Bitcoin) | `bc1qw84zw4836km38rexl66n3a3zvhhj6ea3gukxez` |
+
+**Hosted donations:** Ko-fi (one-time tip or recurring) and Liberapay
+(recurring) — accounts not configured yet; the [support page](https://titanium-download-manager.pages.dev/support#donations)
+will link them here once they are live. Donations are voluntary: TDM needs
+no account and keeps no record of who gives.
+
 ---
 
 <div align="center">
-  <sub>Titanium Download Manager · TDM Tech · <a href="https://titanium-download-manager.pages.dev">titanium-download-manager.pages.dev</a></sub>
+  <sub>Titanium Download Manager · anondevxx · <a href="https://titanium-download-manager.pages.dev">titanium-download-manager.pages.dev</a></sub>
 </div>
